@@ -34,7 +34,7 @@ cd marketplace
 cp .env.example .env
 ```
 
-Измени пароли в `.env` и синхронно обнови пароль в `DATABASE_URL`, затем:
+Измени пароли в `.env` и синхронно обновите пароль в `DATABASE_URL`, затем:
 
 ```bash
 docker compose up --build
